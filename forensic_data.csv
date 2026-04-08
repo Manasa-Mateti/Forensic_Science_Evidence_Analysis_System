@@ -1,0 +1,9 @@
+Case_ID,Crime_Type,Fingerprint_Match_Score,Blood_Alcohol_Level,Location,Status
+C101,Homicide,87,0.02,Mumbai,Open
+C102,Robbery,45,0.08,Pune,Closed
+C103,Assault,76,0.12,Nagpur,Open
+C104,Homicide,92,0.01,Mumbai,Closed
+C105,Robbery,33,0.15,Delhi,Open
+C106,Assault,81,0.05,Pune,Closed
+C107,Homicide,67,0.20,Delhi,Open
+C108,Robbery,54,0.09,Mumbai,Closed
